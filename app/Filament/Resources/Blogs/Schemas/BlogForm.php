@@ -21,6 +21,7 @@ class BlogForm
                     ->label('Titre')
                     ->required(),
                 Select::make('blog_category_id')
+                    ->label('Catégorie (necessite que vous ayez créé Blog Categories)')
                     ->required()
                     ->relationship('category', 'name'),
                 Select::make('type')
