@@ -20,7 +20,7 @@ class TeamMemberResource extends Resource
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
-    protected static ?string $label = "Equipe";
+    protected static ?string $label = "Membres d'équipe";
 
     public static function form(Schema $schema): Schema
     {
